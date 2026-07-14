@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESTER X - Solución Inteligente para Restaurantes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <nav class="navbar">
+            <div class="logo">
+                <div class="logo-icon">EX</div>
+                <span class="logo-text">ESTER X</span>
+            </div>
+            <div class="nav-links">
+                <a href="#problema">Problema</a>
+                <a href="#solucion">Solución</a>
+                <a href="#beneficios">Beneficios</a>
+                <a href="#contacto" class="nav-cta">Contactar</a>
+            </div>
+        </nav>
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="badge">Plataforma de Pedidos Inteligente</div>
+                <h1>Moderniza tu restaurante con <span class="gradient-text">ESTER X</span></h1>
+                <p class="hero-description">Lleva la experiencia de tus clientes al siguiente nivel mediante una plataforma inteligente de pedidos por código QR. Optimiza tu operación, mejora la atención y aumenta tus oportunidades de venta.</p>
+                <div class="hero-buttons">
+                    <a href="#contacto" class="btn btn-primary">Solicitar Demostración</a>
+                    <a href="#solucion" class="btn btn-secondary">Descubrir Más</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number" data-target="60">0</span><span class="stat-suffix">%</span>
+                        <span class="stat-label">Menos tiempo de espera</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="35">0</span><span class="stat-suffix">%</span>
+                        <span class="stat-label">Más ventas</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="100">0</span><span class="stat-suffix">%</span>
+                        <span class="stat-label">Satisfacción</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="phone-mockup">
+                    <div class="phone-frame">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen">
+                            <div class="phone-header">
+                                <div class="restaurant-name">Rico Deli</div>
+                                <div class="table-badge">Mesa #5</div>
+                            </div>
+                            <div class="qr-display">
+                                <div class="qr-code">
+                                    <div class="qr-pattern"></div>
+                                </div>
+                                <p>Escanea para ordenar</p>
+                            </div>
+                            <div class="menu-preview">
+                                <div class="menu-item">
+                                    <span class="item-icon">🍔</span>
+                                    <span class="item-name">Hamburguesa Clásica</span>
+                                    <span class="item-price">$12.99</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="item-icon">🍕</span>
+                                    <span class="item-name">Pizza Margarita</span>
+                                    <span class="item-price">$14.99</span>
+                                </div>
+                                <div class="menu-item">
+                                    <span class="item-icon">🥗</span>
+                                    <span class="item-name">Ensalada César</span>
+                                    <span class="item-price">$9.99</span>
+                                </div>
+                            </div>
+                            <button class="order-btn">Realizar Pedido</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Problema Section -->
+    <section class="section problem-section" id="problema">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">El Problema</span>
+                <h2>Tu restaurante tiene un problema <span class="gradient-text">oculto</span></h2>
+                <p class="section-subtitle">Actualmente el restaurante cuenta con dos niveles. Cuando un cliente desea realizar otro pedido, debe bajar nuevamente al primer nivel.</p>
+            </div>
+            <div class="problem-content">
+                <div class="problem-visual">
+                    <div class="stairs-diagram">
+                        <div class="floor floor-2">
+                            <div class="floor-label">Nivel 2</div>
+                            <div class="client-icon">
+                                <div class="person">👤</div>
+                                <span class="client-thought">"Quiero pedir más..."</span>
+                            </div>
+                        </div>
+                        <div class="stairs">
+                            <div class="stair-step"></div>
+                            <div class="stair-step"></div>
+                            <div class="stair-step"></div>
+                            <div class="stair-step"></div>
+                            <div class="stair-step"></div>
+                            <div class="arrow-down">↓ Bajar</div>
+                        </div>
+                        <div class="floor floor-1">
+                            <div class="floor-label">Nivel 1 - Caja</div>
+                            <div class="register-icon">🖥️</div>
+                        </div>
+                        <div class="stairs stairs-up">
+                            <div class="stair-step"></div>
+                            <div class="stair-step"></div>
+                            <div class="stair-step"></div>
+                            <div class="stair-step"></div>
+                            <div class="stair-step"></div>
+                            <div class="arrow-up">↑ Regresar</div>
+                        </div>
+                        <div class="floor floor-2b">
+                            <div class="floor-label">Nivel 2</div>
+                            <div class="tired-client">
+                                <div class="person">😩</div>
+                                <span>"Ya no quiero volver a bajar..."</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="problem-list">
+                    <h3>Esto provoca:</h3>
+                    <div class="problems">
+                        <div class="problem-item negative">
+                            <span class="problem-icon">⏱️</span>
+                            <div>
+                                <strong>Pérdida de tiempo</strong>
+                                <p>El cliente debe recorrer toda la distancia solo para hacer un pedido</p>
+                            </div>
+                        </div>
+                        <div class="problem-item negative">
+                            <span class="problem-icon">👥</span>
+                            <div>
+                                <strong>Filas y congestión</strong>
+                                <p>Se forman aglomeraciones en la zona de caja</p>
+                            </div>
+                        </div>
+                        <div class="problem-item negative">
+                            <span class="problem-icon">😤</span>
+                            <div>
+                                <strong>Incomodidad</strong>
+                                <p>La experiencia del cliente se ve afectada negativamente</p>
+                            </div>
+                        </div>
+                        <div class="problem-item negative">
+                            <span class="problem-icon">📉</span>
+                            <div>
+                                <strong>Ventas perdidas</strong>
+                                <p>Algunos clientes prefieren no pedir nuevamente</p>
+                            </div>
+                        </div>
+                        <div class="problem-item negative">
+                            <span class="problem-icon">🧑‍🍳</span>
+                            <div>
+                                <strong>Personal sobrecargado</strong>
+                                <p>El personal debe invertir más tiempo atendiendo pedidos</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solución Section -->
+    <section class="section solution-section" id="solucion">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Nuestra Solución</span>
+                <h2>Pedidos inteligentes con <span class="gradient-text">código QR</span></h2>
+                <p class="section-subtitle">Una plataforma web donde cada mesa tendrá un código QR para que los clientes ordenen de forma rápida y sencilla.</p>
+            </div>
+            <div class="solution-flow">
+                <div class="flow-step" data-step="1">
+                    <div class="step-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="7" height="7"></rect>
+                            <rect x="14" y="3" width="7" height="7"></rect>
+                            <rect x="3" y="14" width="7" height="7"></rect>
+                            <rect x="14" y="14" width="7" height="7"></rect>
+                        </svg>
+                    </div>
+                    <h3>1. Escanea QR</h3>
+                    <p>El cliente escanea el código QR de su mesa</p>
+                </div>
+                <div class="flow-arrow">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </div>
+                <div class="flow-step" data-step="2">
+                    <div class="step-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </div>
+                    <h3>2. Abre menú</h3>
+                    <p>Se abre automáticamente el menú digital</p>
+                </div>
+                <div class="flow-arrow">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </div>
+                <div class="flow-step" data-step="3">
+                    <div class="step-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 11l3 3L22 4"/>
+                            <path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/>
+                        </svg>
+                    </div>
+                    <h3>3. Selecciona</h3>
+                    <p>Elige sus productos favoritos</p>
+                </div>
+                <div class="flow-arrow">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </div>
+                <div class="flow-step" data-step="4">
+                    <div class="step-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/>
+                            <path d="M22 4L12 14.01l-3-3"/>
+                        </svg>
+                    </div>
+                    <h3>4. Confirma</h3>
+                    <p>Confirma y envía el pedido</p>
+                </div>
+                <div class="flow-arrow">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </div>
+                <div class="flow-step" data-step="5">
+                    <div class="step-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4-4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 00-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 010 7.75"/>
+                        </svg>
+                    </div>
+                    <h3>5. Cocina recibe</h3>
+                    <p>La impresora recibe la comanda</p>
+                </div>
+                <div class="flow-arrow">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </div>
+                <div class="flow-step" data-step="6">
+                    <div class="step-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5"/>
+                            <path d="M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>6. Se sirve</h3>
+                    <p>El mesero entrega el pedido</p>
+                </div>
+            </div>
+            <div class="solution-visual">
+                <div class="printer-mockup">
+                    <div class="printer-body">
+                        <div class="printer-top"></div>
+                        <div class="printer-slot">
+                            <div class="receipt">
+                                <div class="receipt-header">
+                                    <strong>RICO DELI</strong>
+                                    <span>Mesa #5</span>
+                                </div>
+                                <div class="receipt-divider"></div>
+                                <div class="receipt-items">
+                                    <div class="receipt-item">
+                                        <span>1x Hamburguesa</span>
+                                        <span>$12.99</span>
+                                    </div>
+                                    <div class="receipt-item">
+                                        <span>2x Refresco</span>
+                                        <span>$5.98</span>
+                                    </div>
+                                </div>
+                                <div class="receipt-divider"></div>
+                                <div class="receipt-total">
+                                    <span>TOTAL</span>
+                                    <span>$18.97</span>
+                                </div>
+                                <div class="receipt-footer">
+                                    Pedido automático • ESTER X
+                                </div>
+                            </div>
+                        </div>
+                        <div class="printer-light"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Beneficios Section -->
+    <section class="section benefits-section" id="beneficios">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Beneficios</span>
+                <h2>Todo lo que ganas con <span class="gradient-text">ESTER X</span></h2>
+                <p class="section-subtitle">Una solución completa que transforma la experiencia de tu restaurante.</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 6v6l4 2"/>
+                        </svg>
+                    </div>
+                    <h3>Reduce tiempos de espera</h3>
+                    <p>Los clientes ordenan desde su mesa sin filas ni demoras.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+                        </svg>
+                    </div>
+                    <h3>Mayor comodidad</h3>
+                    <p>Tus clientes disfrutan sin levantarse de su mesa.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4-4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 00-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 010 7.75"/>
+                        </svg>
+                    </div>
+                    <h3>Clientes en sus mesas</h3>
+                    <p>Permanecen cómodos mientras ordenan y esperan.</p>
+                </div>
+                <div class="benefit-card highlight">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/>
+                        </svg>
+                    </div>
+                    <h3>Incrementa las ventas</h3>
+                    <p>Más pedidos, más ingresos, más crecimiento.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 002 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0022 16z"/>
+                            <path d="M7.5 4.21l4.5 2.6 4.5-2.6"/>
+                            <path d="M7.5 19.79V14.6L3 12"/>
+                            <path d="M21 12l-4.5 2.6v5.19"/>
+                            <path d="M3.27 6.96L12 12.01l8.73-5.05"/>
+                            <path d="M12 22.08V12"/>
+                        </svg>
+                    </div>
+                    <h3>Mayor rotación</h3>
+                    <p>Más pedidos por hora en cada mesa.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                        </svg>
+                    </div>
+                    <h3>Atención más rápida</h3>
+                    <p>El pedido llega a cocina en segundos.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/>
+                            <path d="M22 4L12 14.01l-3-3"/>
+                        </svg>
+                    </div>
+                    <h3>Menos errores</h3>
+                    <p>Pedidos precisos sin malinterpretaciones.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                            <path d="M8 21h8M12 17v4"/>
+                        </svg>
+                    </div>
+                    <h3>Imagen moderna</h3>
+                    <p>Tu restaurante se ve innovador y profesional.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M16 21v-2a4 4 0 00-4-4H5a4 4 0 00-4-4v2"/>
+                            <circle cx="8.5" cy="7" r="4"/>
+                            <path d="M20 8v6M23 11h-6"/>
+                        </svg>
+                    </div>
+                    <h3>Optimiza personal</h3>
+                    <p>Tu equipo se enfoca en servir, no en tomar pedidos.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                            <line x1="9" y1="9" x2="9.01" y2="9"/>
+                            <line x1="15" y1="9" x2="15.01" y2="9"/>
+                        </svg>
+                    </div>
+                    <h3>Experiencia premium</h3>
+                    <p>Clientes felices que regresan y recomiendan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparación Section -->
+    <section class="section comparison-section" id="comparacion">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Comparación</span>
+                <h2>Antes vs <span class="gradient-text">Después</span></h2>
+                <p class="section-subtitle">Mira la diferencia que hace ESTER X en la experiencia de tus clientes.</p>
+            </div>
+            <div class="comparison-container">
+                <div class="comparison-card before">
+                    <div class="comparison-header">
+                        <span class="comparison-badge before-badge">Sin ESTER X</span>
+                        <h3>Antes</h3>
+                    </div>
+                    <div class="comparison-steps">
+                        <div class="comp-step">
+                            <span class="comp-icon">↓</span>
+                            <span>Cliente baja escaleras</span>
+                        </div>
+                        <div class="comp-step">
+                            <span class="comp-icon">👥</span>
+                            <span>Hace fila en caja</span>
+                        </div>
+                        <div class="comp-step">
+                            <span class="comp-icon">⏳</span>
+                            <span>Espera su turno</span>
+                        </div>
+                        <div class="comp-step">
+                            <span class="comp-icon">📝</span>
+                            <span>Hace el pedido</span>
+                        </div>
+                        <div class="comp-step">
+                            <span class="comp-icon">↑</span>
+                            <span>Regresa a su mesa</span>
+                        </div>
+                        <div class="comp-step">
+                            <span class="comp-icon">⏱️</span>
+                            <span>Pierde tiempo valioso</span>
+                        </div>
+                        <div class="comp-step negative">
+                            <span class="comp-icon">😔</span>
+                            <span>Puede no volver a pedir</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="comparison-divider">
+                    <div class="vs-badge">VS</div>
+                </div>
+                <div class="comparison-card after">
+                    <div class="comparison-header">
+                        <span class="comparison-badge after-badge">Con ESTER X</span>
+                        <h3>Después</h3>
+                    </div>
+                    <div class="comparison-steps">
+                        <div class="comp-step positive">
+                            <span class="comp-icon">📱</span>
+                            <span>Escanea QR desde su mesa</span>
+                        </div>
+                        <div class="comp-step positive">
+                            <span class="comp-icon">🍽️</span>
+                            <span>Hace el pedido cómodamente</span>
+                        </div>
+                        <div class="comp-step positive">
+                            <span class="comp-icon">✅</span>
+                            <span>La cocina recibe automáticamente</span>
+                        </div>
+                        <div class="comp-step positive">
+                            <span class="comp-icon">🏃</span>
+                            <span>Mesero entrega el pedido</span>
+                        </div>
+                        <div class="comp-step positive">
+                            <span class="comp-icon">⚡</span>
+                            <span>Proceso rápido y eficiente</span>
+                        </div>
+                        <div class="comp-step positive">
+                            <span class="comp-icon">😊</span>
+                            <span>Cliente satisfecho</span>
+                        </div>
+                        <div class="comp-step positive">
+                            <span class="comp-icon">🔄</span>
+                            <span>Pide más sin levantarse</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Valor Section -->
+    <section class="section value-section" id="valor">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Valor para el Negocio</span>
+                <h2>¿Cómo ayuda esta solución a <span class="gradient-text">tu restaurante</span>?</h2>
+            </div>
+            <div class="value-grid">
+                <div class="value-item">
+                    <div class="value-number">01</div>
+                    <h3>Aumenta la comodidad del cliente</h3>
+                    <p>Tus clientes disfrutan de una experiencia sin interrupciones.</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-number">02</div>
+                    <h3>Más ventas adicionales</h3>
+                    <p>Incrementa las probabilidades de que ordenen más productos.</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-number">03</div>
+                    <h3>Mejor flujo de personas</h3>
+                    <p>Elimina aglomeraciones y mejora el tránsito.</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-number">04</div>
+                    <h3>Sin filas</h3>
+                    <p>Los clientes ordenan desde donde están.</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-number">05</div>
+                    <h3>Tiempo optimizado</h3>
+                    <p>Tu personal se enfoca en lo importante.</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-number">06</div>
+                    <h3>Pedidos automáticos</h3>
+                    <p>La recepción de pedidos es instantánea y precisa.</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-number">07</div>
+                    <h3>Cocina organizada</h3>
+                    <p>Las órdenes llegan claras y estructuradas.</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-number">08</div>
+                    <h3>Experiencia moderna</h3>
+                    <p>Tu restaurante se posiciona como innovador.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section" id="contacto">
+        <div class="container">
+            <div class="cta-content">
+                <div class="cta-badge">Comienza Ahora</div>
+                <h2>Moderniza tu restaurante con <span class="gradient-text">ESTER X</span></h2>
+                <p>Lleva la experiencia de tus clientes al siguiente nivel mediante una plataforma inteligente de pedidos por código QR. Optimiza tu operación, mejora la atención y aumenta tus oportunidades de venta.</p>
+                <a href="mailto:Esterxsa@gmail.com" class="btn btn-primary btn-large">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                        <path d="M22 6l-10 7L2 6"/>
+                    </svg>
+                    Solicitar Demostración
+                </a>
+                <div class="cta-email">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                        <path d="M22 6l-10 7L2 6"/>
+                    </svg>
+                    <a href="mailto:Esterxsa@gmail.com">Esterxsa@gmail.com</a>
+                </div>
+            </div>
+            <div class="cta-visual">
+                <div class="cta-phone">
+                    <div class="phone-mockup small">
+                        <div class="phone-frame">
+                            <div class="phone-notch"></div>
+                            <div class="phone-screen">
+                                <div class="success-animation">
+                                    <div class="checkmark">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="3">
+                                            <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/>
+                                            <path d="M22 4L12 14.01l-3-3"/>
+                                        </svg>
+                                    </div>
+                                    <h4>¡Pedido Enviado!</h4>
+                                    <p>Mesa #5</p>
+                                    <p class="time">Tiempo estimado: 8 min</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-icon">EX</div>
+                    <span class="logo-text">ESTER X</span>
+                </div>
+                <div class="footer-info">
+                    <p>Solución inteligente de pedidos para restaurantes</p>
+                    <a href="mailto:Esterxsa@gmail.com">Esterxsa@gmail.com</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ESTER X. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
